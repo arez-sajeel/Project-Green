@@ -1,0 +1,10 @@
+.savings-widget {
+  border: 1px solid #ccc; padding: 16px; border-radius: 8px;
+  max-width: 260px; text-align: center; background: #f9f9f9;
+}
+.toggle-buttons { display: flex; justify-content: space-around; margin-bottom: 10px; }
+.toggle-buttons button { padding: 6px 10px; border: none; background: #e0e0e0; border-radius: 4px; cursor: pointer; }
+.toggle-buttons .active { background: #4CAF50; color: white; }
+.savings-value { font-size: 1.6rem; font-weight: bold; }
+.savings-tip { font-size: 0.85rem; margin-top: 8px; }
+.error { color: #b00020; }
