@@ -1,0 +1,22 @@
+* { outline-offset: 3px; }
+
+*:focus-visible {
+  outline: 3px solid var(--focus-ring);
+}
+
+a {
+  color: var(--brand-dark);
+  text-decoration: underline;
+}
+
+input {
+  padding: 0.7rem;
+  border-radius: var(--radius);
+  border: 2px solid #ddd;
+  width: 100%;
+  font-size: 1rem;
+}
+
+input:focus {
+  border-color: var(--brand-green);
+}
